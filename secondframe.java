@@ -20,7 +20,7 @@ public class secondframe extends frames {
 
 	public secondframe(firstframe f1,ArrayList<User>allusers,User u,firstframe previous)
 	{
-		super("Σελίδα Χρήστη",350,400,"Back to Login Screen",u.getName(),u.getEmail());
+		super("User Page",350,400,"Back to Login Screen",u.getName(),u.getEmail());
 		
 		users=allusers;
 		this.currentuser=u;
