@@ -22,7 +22,7 @@ public class thirdframe  extends frames{
 	public thirdframe(ArrayList<User>allusers,User u,JFrame previous)
 	
 	{
-		super("Πιθανή Μετάδωση ιού",380,300,"","","");
+		super("Potential infections",380,300,"","","");
 		
 		
 		this.allusers=allusers;
