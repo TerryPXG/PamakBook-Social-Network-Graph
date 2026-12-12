@@ -14,7 +14,7 @@ public class firstframe extends frames {
 	public firstframe(ArrayList<User>users)
 	{
 		
-		super("Είσοδος Χρήστη",300,400,"Enter User Page","Please enter your name...","");
+		super("Login",300,400,"Enter User Page","Please enter your name...","");
 
 		this.allusers=users;
 		btninfected=new JButton("Show Potential Infections");
